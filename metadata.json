@@ -1,0 +1,6 @@
+{
+  "name": "SDF Cyber Watch",
+  "description": "A sci-fi cybersecurity incident-response game inspired by The Galaxy Railways. Defend Destiny Station, the Big One, and Iron Berger against cyber sabotage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
